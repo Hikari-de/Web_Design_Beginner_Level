@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(
+        180deg,
+        #cdebed 0%,
+        #A7E9FF 35%,
+        #B8F2E6 70%,
+        #EAFCC2 100%    
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+a{
+    color: white;
+    font-size: 39px;
+    text-decoration: none;
+}
+a:hover{
+    color:violet;
+}
+a:active{
+    color: skyblue;
+}
