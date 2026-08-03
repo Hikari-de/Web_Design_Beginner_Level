@@ -18,8 +18,8 @@ body{
 h1{
     border-style:solid;
     border-radius: 15px;
-    border-color:seagreen;
-    background-color:#2288DD;
+    border-color:rgb(88, 182, 180);
+    background-color:#61b0f1af;
     color: #FF7788;
     text-align:center;
     font-size: 50px;
